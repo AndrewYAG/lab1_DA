@@ -1,0 +1,26 @@
+field,rule,num_changes,example_after
+shift,update shift time,0,
+cycle_time_s,"remove 's', convert to number",643,36
+dimension_mm,inch → mm,11,9.939999999999998
+temp_c,convert to number & fill NaN,2023,162.0
+pressure_bar,convert to number & fill NaN,1847,91.0
+humidity_pct,convert to number & fill NaN,2048,40.0
+defect_code,strip & upper,857,
+material_grade,strip & upper,0,
+shift,strip & upper,0,
+all,drop full duplicates,468,
+temp_c,interpolate & fill remaining NaN,0,
+pressure_bar,interpolate & fill remaining NaN,0,
+humidity_pct,interpolate & fill remaining NaN,0,
+dimension_mm,interpolate & fill remaining NaN,613,9.97
+cycle_time_s,interpolate & fill remaining NaN,0,
+temp_c,clip outliers & fill NaN,107,155.0
+pressure_bar,clip outliers & fill NaN,107,70.0
+humidity_pct,clip outliers & fill NaN,86,37.0
+cycle_time_s,clip outliers & fill NaN,0,
+dimension_mm,clip outliers & fill NaN,0,
+defect_code,clear defect_code if OK,9743,10.1
+logic_conflict,mark batch conflicts,10242,1
+reworked_pair_id,mark REJECT→OK pairs,93,R9378
+all,drop full duplicates after cleaning,5,
+operator_id,fill missing with 'Unknown',408,Unknown
